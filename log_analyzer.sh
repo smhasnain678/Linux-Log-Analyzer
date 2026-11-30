@@ -114,13 +114,6 @@ fi
 exec > >(tee -a "$REPORT_FILE") 2&>1
 echo "Report File: $REPORT_FILE"
 
-
-mkdir -p "$(dirname "$REPORT_FILE")"
-
-exec > >(tee -a "$REPORT_FILE") 2>&1
-
-echo "Report File: $REPORT_FILE"
-
 echo "Analyzing Log Files: $LOG_FILE"
 
 # Check if log file exists
